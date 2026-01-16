@@ -1,6 +1,6 @@
 {
   "name": "marp-generator",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A simple tool to generate HTML and PDF presentations from a directory of MARP markdown files (instead of generating them one at a time).",
   "main": "index.js",
   "type": "module",
