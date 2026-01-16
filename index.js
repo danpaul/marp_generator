@@ -1,3 +1,3 @@
-import marpGenerator from "./src/marpGenerator.js";
+import marpGenerate from "./src/marpGenerator.js";
 
-export default marpGenerator;
+export default marpGenerate;

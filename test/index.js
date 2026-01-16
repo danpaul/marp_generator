@@ -3,7 +3,7 @@ import { fileURLToPath } from "url";
 import { access, readdir, stat, mkdir } from "fs/promises";
 import { constants } from "fs";
 import { strict as assert } from "assert";
-import marpGenerator from "../src/marpGenerator.js";
+import marpGenerate from "../src/marpGenerator.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -32,7 +32,7 @@ async function isFileNotEmpty(filePath) {
 }
 
 async function runTests() {
-  console.log("Starting marpGenerator tests...\n");
+  console.log("Starting marpGenerate tests...\n");
 
   // Ensure output directory exists
   await mkdir(TEST_OUTPUT_DIR, { recursive: true });
@@ -40,7 +40,7 @@ async function runTests() {
   try {
     // Test 1: HTML generation
     console.log("Test 1: Testing HTML generation...");
-    await marpGenerator({
+    await marpGenerate({
       inputDirectory: TEST_INPUT_DIR,
       outputDirectory: TEST_OUTPUT_DIR,
       generatePDFs: false,
@@ -73,7 +73,7 @@ async function runTests() {
 
     // Test 2: PDF generation
     console.log("\nTest 2: Testing PDF generation...");
-    await marpGenerator({
+    await marpGenerate({
       inputDirectory: TEST_INPUT_DIR,
       outputDirectory: TEST_OUTPUT_DIR,
       generatePDFs: true,

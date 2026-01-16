@@ -42,7 +42,7 @@ async function copyDir(src, dest) {
   }
 }
 
-const marpGenerator = async (optionsIn = {}) => {
+const marpGenerate = async (optionsIn = {}) => {
   const options = { ...DEFAULT_OPTIONS, ...optionsIn };
   if (!options.inputDirectory || !options.outputDirectory) {
     throw new Error("inputDirectory and outputDirectory are required options.");
@@ -79,4 +79,4 @@ const marpGenerator = async (optionsIn = {}) => {
   }
 };
 
-export default marpGenerator;
+export default marpGenerate;

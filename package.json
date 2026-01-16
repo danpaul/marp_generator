@@ -1,6 +1,6 @@
 {
   "name": "marp-generator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A simple tool to generate HTML and PDF presentations from a directory of MARP markdown files (instead of generating them one at a time).",
   "main": "index.js",
   "type": "module",
@@ -25,6 +25,10 @@
   ],
   "author": "",
   "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danpaul/marp_generator.git"
+  },
   "dependencies": {
     "@marp-team/marp-cli": "^4.2.0",
     "@marp-team/marp-core": "^4.1.0"

@@ -11,9 +11,9 @@ npm install marp-generator
 ## Usage
 
 ```javascript
-import marpGenerator from 'marp-generator';
+import marpGenerate from 'marp-generator';
 
-await marpGenerator({
+await marpGenerate({
   inputDirectory: './presentations',
   outputDirectory: './output',
   generatePDFs: true // optional, defaults to false
