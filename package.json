@@ -1,0 +1,32 @@
+{
+  "name": "marp-generator",
+  "version": "1.0.0",
+  "description": "A simple tool to generate HTML and PDF presentations from a directory of MARP markdown files (instead of generating them one at a time).",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "scripts": {
+    "test": "node test/index.js",
+    "build": "node generate_presentations.js"
+  },
+  "keywords": [
+    "marp",
+    "presentation",
+    "markdown",
+    "slides",
+    "pdf",
+    "html"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@marp-team/marp-cli": "^4.2.0",
+    "@marp-team/marp-core": "^4.1.0"
+  }
+}
